@@ -1,2 +1,5 @@
 feed,source_station_id,detected,status,publish_from,note
 US-COSTCO,1165,2026-11-02,on,2026-11-11,Found by the 2026-11-02 sweep (issue #5); identified on 2026-11-11 as the gas station of the DC warehouse (#1120) and given a us_extra_ids.csv row; publish_from is the first capture_date that polled it as a watched id
+US-COSTCO,655,2026-12-03,hold,,found by the 2026-12-03 sweep: premium=4.279 regular=5.999
+US-COSTCO,1721,2026-12-03,hold,,found by the 2026-12-03 sweep: premium=6.999 regular=5.999
+US-COSTCO,1805,2026-12-03,hold,,found by the 2026-12-03 sweep: premium=6.999 regular=5.999
