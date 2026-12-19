@@ -1,14 +1,14 @@
 {
-  "capture_id": "2026-12-18T2157Z",
+  "capture_id": "2026-12-19T0508Z",
   "close": {
-    "outcome": "success"
+    "outcome": "skipped"
   },
   "countries": {
     "AU": {
       "feeds": [
         "AU-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 42,
       "stations": 14,
       "status": "ok"
@@ -17,7 +17,7 @@
       "feeds": [
         "CA-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 164,
       "stations": 84,
       "status": "degraded"
@@ -26,7 +26,7 @@
       "feeds": [
         "GB-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 69,
       "stations": 23,
       "status": "ok"
@@ -35,7 +35,7 @@
       "feeds": [
         "JP-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 105,
       "stations": 27,
       "status": "ok"
@@ -44,7 +44,7 @@
       "feeds": [
         "MX-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 38,
       "stations": 19,
       "status": "ok"
@@ -53,7 +53,7 @@
       "feeds": [
         "TW-COSTCO"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 7,
       "stations": 3,
       "status": "degraded"
@@ -63,7 +63,7 @@
         "US-COSTCO",
         "US-SAMS"
       ],
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "rows": 2564,
       "stations": 1141,
       "status": "degraded"
@@ -77,18 +77,18 @@
     "AU-COSTCO": {
       "consecutive_failures": 0,
       "dropped": {},
-      "duration_s": 1.0,
+      "duration_s": 0.6,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
-      "price_fingerprint": "sha256:56ffeb846b11e3c8721cc91ed0b3276d5ffb86577d2bdeafd8a59bb733c3e78b",
+      "last_success_capture_id": "2026-12-19T0508Z",
+      "price_fingerprint": "sha256:fa84a20bc1ddc7ef7df110f3307bbb51d8c1bfa10614e11196fac190d5b4b048",
       "recent_errors": [],
       "requests": 1,
       "rows": 42,
       "source": "costco-occ",
       "stations": 14,
       "status": "ok",
-      "unchanged_since_capture_id": "2026-12-18T2157Z",
+      "unchanged_since_capture_id": "2026-12-19T0508Z",
       "warnings": []
     },
     "CA-COSTCO": {
@@ -97,18 +97,18 @@
         "not_open": 2,
         "out_of_bounds": 11
       },
-      "duration_s": 1.2,
+      "duration_s": 1.1,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
-      "price_fingerprint": "sha256:d6cc33b1474d79d811aa121babf20627ba6f24238e7acb9e266c237d53f81dbf",
+      "last_success_capture_id": "2026-12-19T0508Z",
+      "price_fingerprint": "sha256:d4fca7cfaf499576f56c9a722468fd7c0f33c63d6e73ac0caca93af1b4f9a8d9",
       "recent_errors": [],
       "requests": 1,
       "rows": 164,
       "source": "costco-ca-lookup",
       "stations": 84,
       "status": "degraded",
-      "unchanged_since_capture_id": "2026-12-18T2157Z",
+      "unchanged_since_capture_id": "2026-12-19T0508Z",
       "warnings": [
         {
           "code": "timezone_from_region",
@@ -171,10 +171,10 @@
     "GB-COSTCO": {
       "consecutive_failures": 0,
       "dropped": {},
-      "duration_s": 0.3,
+      "duration_s": 0.6,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "price_fingerprint": "sha256:62be3a4d1bcfb449a505072fdd063b4cbc3f71a46efbfdd0bdda6e5026388a61",
       "recent_errors": [],
       "requests": 1,
@@ -188,27 +188,27 @@
     "JP-COSTCO": {
       "consecutive_failures": 0,
       "dropped": {},
-      "duration_s": 0.3,
+      "duration_s": 0.1,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
-      "price_fingerprint": "sha256:564f6a6228c51a7c76815200cd8b45efb93fd74c63ff64786ce968f673e52608",
+      "last_success_capture_id": "2026-12-19T0508Z",
+      "price_fingerprint": "sha256:9eefe8928a7061f4096e4ec38f80d34bcf284d4b41084fa230f7d1a05c3e2032",
       "recent_errors": [],
       "requests": 1,
       "rows": 105,
       "source": "costco-occ",
       "stations": 27,
       "status": "ok",
-      "unchanged_since_capture_id": "2026-12-18T1241Z",
+      "unchanged_since_capture_id": "2026-12-19T0508Z",
       "warnings": []
     },
     "MX-COSTCO": {
       "consecutive_failures": 0,
       "dropped": {},
-      "duration_s": 0.5,
+      "duration_s": 0.4,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "price_fingerprint": "sha256:49933e7634419548b9f90003dcff4d49f34be7d22c626ebbd804a4e1fb1673a4",
       "recent_errors": [],
       "requests": 1,
@@ -222,10 +222,10 @@
     "TW-COSTCO": {
       "consecutive_failures": 0,
       "dropped": {},
-      "duration_s": 0.7,
+      "duration_s": 0.2,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
+      "last_success_capture_id": "2026-12-19T0508Z",
       "price_fingerprint": "sha256:98ec34adcfe4c47ed3611daded4071efe9d27b5c9f1e1e617d15bedc2542d5da",
       "recent_errors": [],
       "requests": 1,
@@ -247,15 +247,15 @@
       "held": {
         "1799": "not_open"
       },
-      "last_success_capture_id": "2026-12-18T2157Z",
-      "price_fingerprint": "sha256:75ce90f4f38315a1eff352d852b9c93654e72450f4f62b37bc4b0b07e200601c",
+      "last_success_capture_id": "2026-12-19T0508Z",
+      "price_fingerprint": "sha256:9de905fc1a15e53eb4532627290c821c1f3f0b0ea14214903c4d11b448bbfe99",
       "recent_errors": [],
       "requests": 62,
       "rows": 1288,
       "source": "costco-us-gasprices",
       "stations": 608,
       "status": "degraded",
-      "unchanged_since_capture_id": "2026-12-18T2157Z",
+      "unchanged_since_capture_id": "2026-12-19T0508Z",
       "warnings": [
         {
           "code": "not_in_ecom_api",
@@ -287,8 +287,8 @@
       "duration_s": 0.0,
       "errors": [],
       "held": {},
-      "last_success_capture_id": "2026-12-18T2157Z",
-      "price_fingerprint": "sha256:ff4793a62e3c3aced97e3fc0e2554388c2e17a3e1a5ab03ceb562a0af49114eb",
+      "last_success_capture_id": "2026-12-19T0508Z",
+      "price_fingerprint": "sha256:fecd2dedc72b136bfd413acffc978f3576b4d949372bcf657561ff0f9b819274",
       "recent_errors": [
         {
           "capture_id": "2026-12-15T1354Z",
@@ -308,7 +308,7 @@
       "source": "sams-fuel-center",
       "stations": 533,
       "status": "degraded",
-      "unchanged_since_capture_id": "2026-12-18T2157Z",
+      "unchanged_since_capture_id": "2026-12-19T0508Z",
       "warnings": [
         {
           "code": "mislabeled_grade",
@@ -325,23 +325,23 @@
       ]
     }
   },
-  "finished_at_utc": "2026-12-18T21:57:21Z",
+  "finished_at_utc": "2026-12-19T05:08:08Z",
   "fx": {
-    "rate_date": "2026-12-19",
+    "rate_date": "2026-12-20",
     "source": "frankfurter-v2",
     "status": "ok"
   },
-  "git_sha": "772795bfb6dccfafd9abf3c25331e3de0f8aee5a",
+  "git_sha": "f23e7a2b40c80adb3e92540bb0b9acf59b39a94a",
   "publish": {
-    "consecutive_failures": 0,
-    "outcome": "success",
+    "consecutive_failures": 1,
+    "outcome": "failure",
     "unpublished": []
   },
   "run_attempt": 1,
-  "run_id": 50396740005,
-  "run_url": "https://github.com/coatless-data/club-gas-prices/actions/runs/50396740005",
+  "run_id": 50447097670,
+  "run_url": "https://github.com/coatless-data/club-gas-prices/actions/runs/50447097670",
   "schema_version": 1,
-  "started_at_utc": "2026-12-18T21:57:21Z",
+  "started_at_utc": "2026-12-19T05:08:08Z",
   "warnings": [
     {
       "code": "previous_state_unavailable",
